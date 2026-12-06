@@ -127,16 +127,6 @@ Cursor-Chase
 
 ---
 
-## Screenshots
-
-Replace the placeholder below with gameplay screenshots or a GIF.
-
-<p align="center">
-    <img src="screenshots/gameplay.png" width="900">
-</p>
-
----
-
 ## Design Philosophy
 
 Most survival games challenge players to avoid external enemies.
